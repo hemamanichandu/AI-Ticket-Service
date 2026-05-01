@@ -1,0 +1,17 @@
+
+FOR THIS SERVICE
+http://localhost:1010/ai/generate
+POST
+
+{
+   "prompt": "User cannot login"
+}
+
+************
+FOR MICROSERVICE
+http://localhost:8765/ai-service/ai/generate
+POST
+
+{
+  "prompt": "not login to my account"
+}

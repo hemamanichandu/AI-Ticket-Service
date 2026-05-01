@@ -1,0 +1,11 @@
+http://localhost:8765/ticket-service/tickets/create
+POST
+
+{
+  "title": "Login issue",
+  "description": "not login to my account"
+}
+BODY
+
+TO get akl
+http://localhost:8765/ticket-service/tickets/all
